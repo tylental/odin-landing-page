@@ -1,0 +1,202 @@
+body {
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Roboto';
+}
+
+.header {
+    width: 100%;
+    background: #1F2937;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding-bottom: 32px;
+    padding-top: 16px;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 32px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.headerInfo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 32px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.headerInfoBody {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.headerLogo {
+    font-weight: 900;
+    font-size: 24px;
+    color: #F9FAF8;
+}
+
+.links {
+    display: flex;
+    color: #E5E7EB;
+    font-size: 18px;
+    gap: 12px;
+}
+
+.infoTitle {
+    color: #F9FAF8;
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.infoBody {
+    color: #E5E7EB;
+    font-size: 18px;
+}
+
+.signUpButton {
+    background-color: #3882F6;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 8px;
+    max-width: 80px;
+}
+
+img {
+    width: 400px;
+}
+
+.information {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding-bottom: 64px;
+    padding-top: 32px;
+    align-items: center;
+
+}
+
+.informationTitle {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
+
+.boxes {
+    display: flex;
+    gap: 64px;
+    flex-wrap: wrap;
+}
+
+.box {
+    max-width: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+}
+
+.blueBox {
+    border: 4px solid #3882F6;
+    border-radius: 12px;
+    width: 150px;
+    height: 150px;
+    overflow: hidden;
+}
+
+.blueBox img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.quote {
+    width: 100%;
+    background: #E5E7EB;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 64px;
+    padding-bottom: 64px;
+}
+
+.quoteBody {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+}
+
+.quoteAuthor {
+    font-size: 18px;           
+    font-style: normal;       
+    color: #1F2937;            
+    align-self: flex-end;
+    font-weight: 900;
+}
+
+.callToAction {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 64px;
+    padding-bottom: 64px;
+}
+
+.callToActionContent {
+    display: flex;
+    max-width: 50%;
+    background: #3882F6;
+    padding: 48px;
+    gap: 80px;
+    color: #F9FAF8;
+    border-radius: 12px;
+}
+
+.callToActionText {
+    display: flex;
+    flex-direction: column;
+}
+
+.callToAction .signUpButton {
+    border: 2px solid #F9FAF8;
+}
+
+.footer {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 32px;
+    padding-bottom: 32px;
+    background: #1F2937;
+    color: #F9FAF8;
+}
